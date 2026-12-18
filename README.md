@@ -26,9 +26,9 @@
 
 专注于**软件测试工程**与 **AI 应用开发**的折腾型开发者，平时喜欢把重复流程做成自动化工具，也会把踩坑与实践写进博客里。
 
-- 🧪 **测试工程**：接口测试、自动化测试、缺陷定位与版本发布保障
-- ⚙️ **后端与全栈**：Python / FastAPI / React / TypeScript，以及 Linux、Nginx 日常运维
-- 🤖 **AI 与工具链**：RAG 知识库、LLM Agent 工作流、API 网关与效率小工具
+- **测试工程**：接口测试、自动化测试、缺陷定位与版本发布保障
+- **后端与全栈**：Python / FastAPI / React / TypeScript，以及 Linux、Nginx 日常运维
+- **AI 与工具链**：RAG 知识库、LLM Agent 工作流、API 网关与效率小工具
 
 ---
 
