@@ -38,7 +38,6 @@
 | :--- | :--- | :--- |
 | [**LocalRAG**](https://github.com/YEYUbaka/LocalRAG) | 本地优先的 RAG 个人知识库系统，支持向量检索、BM25/RRF 混合重排与 SSE 流式问答 | `Python` `FastAPI` `React` `ChromaDB` |
 | [**AI-learning-companion**](https://github.com/YEYUbaka/AI-learning-companion) | AI 个性化学习平台，支持智能学习计划、智能组卷、知识图谱与 AI 问答 | `Python` `FastAPI` `React` |
-| [**yeyu-api**](https://github.com/YEYUbaka/yeyu-api) | 面向个人开发者的公益 API 聚合平台 | `Python` `API` |
 | [**new-api-commandcode-session**](https://github.com/YEYUbaka/new-api-commandcode-session) | Zero-code New API `param_override` presets for Command Code Session ID compatibility | `New API` `Preset` |
 | [**doubanspider**](https://github.com/YEYUbaka/doubanspider) | 豆瓣电影信息爬虫与数据分析可视化项目 | `Python` `Data Viz` |
 
